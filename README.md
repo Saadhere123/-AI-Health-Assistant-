@@ -20,9 +20,7 @@ OpenRouter API 🤖
 LLaMA 3 Model 🧠
 HTML/CSS (for UI styling)
 📦 Installation Guide
-1️⃣ Clone Repository
-git clone https://github.com/your-username/ai-health-assistant.git
-cd ai-health-assistant
+
 2️⃣ Install Dependencies
 pip install -r requirements.txt
 3️⃣ Setup Environment Variables
